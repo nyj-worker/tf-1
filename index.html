@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>공직업무 혁신단 제안</title>
+<meta name="claude:search" content="공직업무 혁신단(TF) 구성을 제안하는 한국어 인터랙티브 소개 페이지입니다. 흩어진 서류가 정리되는 3D 장면, 투입 인력 계산기, 타 기관 사례 비교, 자료 취합과 민원 기한 알림 시연, 12주 일정 탐색, 전담 전환 판단표를 직접 조작할 수 있습니다. 노란 서류봉투와 붉은 도장을 모티프로 한 제안서형 웹사이트입니다.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--env:light-dark(#f6c21c,#e3ad0c);--on:#1b1608;--bg:light-dark(#fff,#17140c);--ink:light-dark(#1b1608,#f6f0df);--sub:light-dark(#5d5540,#b9af95);--line:light-dark(#d9d3c2,#443d2b);--soft:light-dark(#fdf3cf,#2a2412);--red:light-dark(#c8281c,#ff7a68);--stamp:#c8281c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Gothic A1','Noto Sans KR','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+h1,h2{font-weight:800;line-height:1.2;letter-spacing:-.03em;margin:0;text-wrap:balance}h2{font-size:clamp(28px,4vw,42px);max-width:22em}h3{font-size:20px;line-height:1.35;margin:0}
+p{margin:0;max-width:42em}.lead{margin-top:14px;color:var(--sub);font-size:17px}.note{font-size:14px;color:var(--sub)}
+a{color:inherit;text-underline-offset:3px}button,input{font:inherit;color:inherit}
+button{min-height:44px;cursor:pointer}:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.btn{background:var(--ink);color:var(--bg);border:0;border-radius:4px;padding:9px 18px;font-weight:600}
+.btn.alt{background:none;color:var(--ink);border:1px solid var(--ink)}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--red);cursor:pointer}
+.yel{background:var(--env);color:var(--on);--ink:#1b1608;--sub:#4a3d10;--line:#b88d06;--red:#b01c11;--bg:#fff}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:#1b1608;color:#fff}nav .scroll{display:flex;gap:4px;padding:0 max(5vw,16px);max-width:none;scrollbar-width:none}
+nav a{flex:none;padding:12px 10px;font-size:15px;text-decoration:none}nav a:hover{text-decoration:underline}nav a:first-child{font-weight:800;padding-left:0;margin-right:auto}
+#top{padding:clamp(28px,4vw,52px) max(5vw,16px) 0}
+#top h1{font-size:clamp(32px,4.4vw,52px);max-width:15em}
+#top .row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px 48px;align-items:end}
+#top p{font-size:17px}
+#stage{position:relative;height:clamp(320px,38vw,430px);margin:8px calc(-1*max(5vw,16px)) 0;touch-action:pan-y}
+#stage canvas{display:block;width:100%;height:100%}
+#tags a{position:absolute;transform:translate(-50%,0);background:#fff;color:#1b1608;border:1.5px solid #1b1608;border-radius:3px;padding:8px 12px;font-weight:600;font-size:15px;line-height:1.3;text-decoration:none;text-align:center;white-space:nowrap;transition:opacity .2s}
+#tags a:hover{background:#1b1608;color:#fff}
+.mix{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;max-width:620px;margin:0 auto;padding:6px 0 26px;font-weight:600}
+.fall{display:none}.no3d #stage{height:auto;padding:24px 16px}.no3d #tags{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.no3d #tags a{position:static;transform:none;opacity:1!important;pointer-events:auto!important}.no3d .mix{display:none}
+@media(max-width:700px){#top .row{grid-template-columns:minmax(0,1fr)}#tags a{font-size:13px;padding:6px 7px}}
+</style>
+<nav aria-label="페이지 목차"><div class="scroll"><a href="#top">공직업무 혁신단</a><a href="#why">이유</a><a href="#cases">사례</a><a href="#demo">시범과제</a><a href="#ask">요청</a><a href="#team">조직</a><a href="#plan">일정</a><a href="#result">성과</a><a href="#risk">안전장치</a></div></nav>
+<header id="top" class="yel"><div class="in">
+<div class="row"><h1>직원이 겪는 업무 처리의 어려움을 AI로 진단하고 해결합니다</h1>
+<p>공직업무 혁신단은 직원이 겪는 업무 처리의 어려움을 분석하고, AI로 자동화·효율화하는 부서 간 TF입니다.</p></div></div>
+<div id="stage"><div id="tags"><a href="#demo" data-p="0">자료 취합·통계</a><a href="#demo" data-p="1">민원 처리</a><a href="#more">보고서·공문</a><a href="#more">법령·지침 검색</a></div></div>
+<div class="mix"><label for="mix">흩어진 업무</label><input id="mix" type="range" min="0" max="100" value="0" aria-label="서류 정리 정도"><span>정리된 업무</span></div>
+</header>
+
+<style>
+#why dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin:36px 0 0}#why dt{font-weight:800;font-size:20px;border-top:3px solid var(--ink);padding-top:14px}#why dd{margin:8px 0 0}
+#why ol{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+#why li{background:#fff;color:#1b1608;padding:20px 20px 24px 34px;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 50%,calc(100% - 18px) 100%,0 100%,18px 50%)}#why li p{margin-top:6px;font-size:15px;padding-right:12px}
+#why li:first-child{clip-path:polygon(0 0,calc(100% - 18px) 0,100% 50%,calc(100% - 18px) 100%,0 100%);padding-left:20px}
+#why .after{margin-top:20px}#why{border-top:1.5px solid #1b1608}
+@media(max-width:860px){#why dl{grid-template-columns:minmax(0,1fr)}#why ol{grid-template-columns:minmax(0,1fr)}#why li,#why li:first-child{clip-path:none;padding:16px 20px}}
+</style>
+<section id="why" class="band yel"><div class="in"><h2>만들어 본 직원은 있지만, 성과로 묶을 공식 조직이 없습니다</h2>
+<dl><div><dt>개발 경험이 있습니다</dt><dd>스마트 행정혁신 연구동아리 사피(SAPI)는 외부 용역 없이 ‘스마트 화물팀 통합대시보드’를 만들었습니다. 학습리더는 행정안전부 AI 챔피언 그린·블루 등급을 받았습니다. <a href="https://www.wikitree.co.kr/articles/1179942">위키트리</a></dd></div>
+<div><dt>시정 방향과 맞습니다</dt><dd>민선 9기 인수위원회의 산하기관 업무보고에서 외부 용역 대신 공직자가 AI를 활용하라는 주문이 나왔습니다. <a href="https://www.inews24.com/view/1980985">아이뉴스24</a> 시장님은 월례조회에서 학습동아리 지원 의사도 밝히셨습니다.</dd></div>
+<div><dt>정부가 지원합니다</dt><dd>행정안전부는 2026년 9월 8일 공무원의 AI 직접개발 활성화 방안을 국무회의에 보고했습니다. 개발환경, 보안 검증, 보상이 포함됩니다. <a href="https://zdnet.co.kr/view/?no=20260908140127">지디넷코리아</a></dd></div></dl>
+<ol aria-label="혁신단이 일하는 순서"><li><h3>진단</h3><p>면담과 설문으로 반복·대기·중복 입력을 찾고 소요시간을 잽니다.</p></li><li><h3>사례 연구</h3><p>타 지자체, 공공기관, 중앙부처의 방식이 우리 시에 맞는지 검토합니다.</p></li><li><h3>자동화</h3><p>담당자와 시제품을 만들고 실제 업무에서 검증합니다.</p></li><li><h3>확산</h3><p>효과가 확인된 것만 매뉴얼, 소스, 교육 자료와 함께 넘깁니다.</p></li></ol>
+<p class="after">스마트도시과는 시 공통 정보화 기반을 맡고, 혁신단은 부서별 업무 개선 과제를 맡는 분담을 제안합니다.</p></div></section>
+
+<style>
+#cases .g{display:grid;grid-template-columns:230px minmax(0,1fr);gap:0;margin-top:36px;border:1.5px solid var(--ink);border-radius:4px;overflow:hidden}
+#ct{display:flex;flex-direction:column;border-right:1.5px solid var(--ink)}#ct button{flex:1;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:14px 20px;font-weight:600;font-size:17px}#ct button:last-child{border:0}
+#ct button[aria-selected=true]{background:var(--env);color:#1b1608}
+#cp{padding:clamp(20px,3vw,36px);min-height:400px}#cp>p{margin-top:8px}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 14px;align-items:center;margin-top:14px}.bar i{display:block;height:34px;background:var(--line);border-radius:2px;animation:gr .5s ease-out;transform-origin:left}.bar.on i{background:var(--red)}.bar b{font-size:18px}.bar div{display:flex;align-items:center;gap:12px}.bar b{flex:none}
+@keyframes gr{from{transform:scaleX(0)}}
+#cp .big{font-size:clamp(40px,6vw,64px);font-weight:800;line-height:1.15;letter-spacing:-.04em;margin-top:18px}
+#cp .use{background:var(--soft);padding:16px 18px;margin-top:24px;border-radius:3px;max-width:none}
+@media(max-width:700px){#cases .g{grid-template-columns:minmax(0,1fr)}#ct{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1.5px solid var(--ink)}#ct button{flex:none;border-bottom:0;border-right:1px solid var(--line);padding:10px 16px}.bar{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="cases" class="band"><div class="in"><h2>다른 기관은 작은 반복 업무부터 줄였습니다</h2>
+<p class="lead">기관을 선택하면 성과와 남양주시 적용점을 볼 수 있습니다. 수치는 언론 보도와 기관 보도자료에 공개된 값이며, 측정 방식은 기관마다 다릅니다.</p>
+<div class="g"><div id="ct" role="tablist" aria-label="기관 선택"></div><div id="cp" role="tabpanel" aria-live="polite"></div></div></div></section>
+
+<style>
+#demo{background:var(--soft)}#demo .sw{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 16px}#demo .sw button{background:none;border:1.5px solid var(--ink);border-radius:4px;padding:8px 18px;font-weight:600}#demo .sw [aria-selected=true]{background:var(--ink);color:var(--bg)}
+.pan{background:var(--bg);border-radius:4px;padding:clamp(16px,3vw,32px)}.pan[hidden]{display:none}.pan h3+p{margin-top:6px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;margin-top:22px}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600;font-size:14px;color:var(--sub)}
+#sheet input{width:100%;min-height:44px;font-size:16px;padding:6px 8px;background:none;border:1px solid var(--line);border-radius:3px}#sheet td{padding:4px 6px 4px 0;border:0;vertical-align:middle}#sheet th{padding-left:0}
+#out{background:var(--soft);padding:20px;border-radius:3px}#out .sum{display:flex;flex-wrap:wrap;gap:6px 32px;margin-top:4px}#out .sum b{display:block;font-size:32px;line-height:1.2}#out ul{margin:14px 0 0;padding:0;list-style:none}#out li{padding:8px 0;border-top:1px solid var(--line)}
+.bad{color:var(--red);font-weight:600}.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+#due{margin-top:8px}#due div{display:grid;grid-template-columns:8.5em minmax(0,1fr) 7.5em;gap:12px;align-items:center;border-top:1px solid var(--line);min-height:52px}#due label{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}#due input{width:20px;height:20px;accent-color:var(--red)}
+#due i{display:block;height:14px;background:var(--env);border-radius:2px;transition:width .25s}#due .hot i{background:var(--red)}#due .ok{color:var(--sub)}#due .ok i{background:var(--line)}#due span{font-weight:600;text-align:right}#due .hot span{color:var(--red)}
+#more{margin-top:40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px}#more h3{margin-bottom:4px}
+@media(max-width:800px){.two,#more{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){#due div{grid-template-columns:7.2em minmax(0,1fr) 6em;gap:8px;font-size:15px}}
+</style>
+<section id="demo" class="band"><div class="in"><h2>시범과제가 어떻게 작동하는지 직접 눌러 보세요</h2>
+<p class="lead">효과를 재기 쉽고 개인정보 부담이 작은 두 과제를 먼저 추진합니다. 아래는 가상 자료로 만든 시연이며 실제 시스템이 아닙니다.</p>
+<div class="sw" role="tablist" aria-label="시범과제 선택"><button role="tab" id="t0" aria-controls="d0" aria-selected="true">자료 취합 자동화</button><button role="tab" id="t1" aria-controls="d1" aria-selected="false">민원 처리기한 알림</button></div>
+<div class="pan" id="d0" role="tabpanel" aria-labelledby="t0"><h3>부서별 제출자료를 합치고 누락과 오류를 찾습니다</h3><p>칸의 값을 바꾼 뒤 취합을 다시 실행해 보세요. 자료 민감도는 낮습니다.</p>
+<div class="two"><div><table id="sheet"><thead><tr><th>부서(가상)</th><th>건수</th><th>금액(만 원)</th></tr></thead><tbody></tbody></table><div class="act"><button class="btn" id="run">취합 실행</button><button class="btn alt" id="sreset">처음 값으로</button></div></div><div id="out" aria-live="polite"></div></div></div>
+<div class="pan" id="d1" role="tabpanel" aria-labelledby="t1" hidden><h3>기한이 가까운 민원을 담당자에게 알립니다</h3><p>날짜를 넘기면 알림 대상이 바뀝니다. 답변을 마친 민원은 체크하세요. 민원 본문은 쓰지 않고 접수번호와 기한만 사용합니다.</p>
+<label for="day" style="display:block;margin-top:18px;font-weight:600">오늘부터 <span id="dv">0일 뒤</span></label><input id="day" type="range" min="0" max="7" value="0"><p id="dsum" aria-live="polite" style="font-weight:600"></p><div id="due"></div></div>
+<div id="more"><div><h3>보고서·공문·보도자료</h3><p>AI용 표준 지시문과 서식 모음을 만듭니다. 이번에는 진단까지 마치고 다음 과제로 넘깁니다.</p></div><div><h3>법령·지침·과거 자료 검색</h3><p>근거 조문을 함께 보여주는 업무 지침 검색입니다. 역시 진단 후 다음 과제로 추진합니다.</p></div>
+<div><h3>최종 선정 기준</h3><p>발생 빈도, 절감 시간, 자료 민감도, 다른 부서 확산 가능성의 네 가지로 정합니다.</p></div><div><h3>우리 시의 첫 실증</h3><p>화물팀 통합대시보드는 새 과제와 별도로 도입 전후 처리시간을 측정해 실증 사례로 정리합니다.</p></div></div></div></section>
+
+<style>
+#ask .g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px 64px;margin-top:36px}
+#ask ol{margin:0;padding:0;list-style:none;display:grid;gap:28px;align-content:start}#ask li p{margin-top:6px}
+#calc{background:var(--soft);padding:26px;border-radius:4px}#calc output{display:block;font-size:clamp(44px,7vw,68px);font-weight:800;line-height:1.1;letter-spacing:-.04em}
+#calc label{display:flex;justify-content:space-between;margin-top:12px;font-weight:600}
+@media(max-width:760px){#ask .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="ask" class="band"><div class="in"><h2>결정을 요청드리는 사항은 두 가지입니다</h2>
+<div class="g"><ol>
+<li><h3>TF 구성 승인과 인력 배치</h3><p>단장을 포함한 8명 내외를 겸임으로 지정하고, 주 1일의 활동 시간을 공식 인정합니다.</p></li>
+<li><h3>성과 인센티브</h3><p>시범 성과가 확인된 참여자를 적극행정 우수공무원 선발과 연계해 보상합니다.</p></li>
+<li><h3>이번에 요청하지 않는 것</h3><p>전담 인력과 신규 예산은 요청하지 않습니다. 필요하면 12주차 결과보고에서 근거와 함께 다시 건의합니다.</p></li></ol>
+<div id="calc"><h3>투입 인력 계산</h3><output id="md" for="c0 c1 c2">96인일</output><p class="note" id="mdn">8명 × 주 1일 × 12주</p>
+<label for="c0">인원 <span id="v0">8명</span></label><input id="c0" type="range" min="4" max="15" value="8">
+<label for="c1">주당 활동일 <span id="v1">1일</span></label><input id="c1" type="range" min="0.5" max="3" step="0.5" value="1">
+<label for="c2">기간 <span id="v2">12주</span></label><input id="c2" type="range" min="4" max="24" value="12">
+<button class="btn alt" id="creset">제안값으로 되돌리기</button></div></div></div></section>
+
+<style>
+#org{display:grid;gap:14px;margin-top:36px}.ro{display:grid;grid-template-columns:10em 13em minmax(0,1fr);gap:8px 24px;align-items:center;border-bottom:1px solid var(--line);padding:10px 0 18px}.ppl{display:flex;gap:6px}.ppl svg{width:34px;height:40px;fill:var(--ink)}.ro:first-child svg{fill:var(--red)}
+#turn{margin-top:44px;background:var(--env);color:#1b1608;padding:clamp(20px,3vw,34px);border-radius:4px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:center;--red:#b01c11}
+#turn label{display:flex;gap:12px;align-items:center;min-height:48px;cursor:pointer}#turn input{width:22px;height:22px;flex:none;accent-color:#1b1608}
+#seal{justify-self:center;width:190px;height:190px;border:6px solid #b01c11;border-radius:50%;color:#b01c11;display:grid;place-content:center;text-align:center;font-weight:800;font-size:22px;line-height:1.3;transform:rotate(-9deg);padding:16px}#seal.no{border:3px dashed #6b5510;color:#4a3d10;transform:none;font-size:18px}
+@media(max-width:700px){.ro{grid-template-columns:minmax(0,1fr) auto}.ro p{grid-column:1/-1}#turn{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="team" class="band"><div class="in"><h2>8명이 겸임으로 시작하고, 조건을 채우면 전담을 건의합니다</h2>
+<p class="lead">단장은 여러 부서의 협조를 이끌 부시장을 제안합니다. 시는 2024년 경기도의료원 유치 전담반도 <a href="https://kyeongin.com/reporter/zee?page=75">부시장 총괄</a>로 꾸렸습니다. 과제를 맡긴 부서의 담당자는 과제 기간에만 함께합니다.</p>
+<div id="org"></div>
+<div id="turn"><div><h3>전담 전환 조건(안)</h3><p>충족한 항목을 눌러 결과를 확인해 보세요.</p><label><input type="checkbox" id="q0">시범과제 2개 모두 실제 업무에 사용</label><label><input type="checkbox" id="q1">1개 이상 과제가 시간 절감 목표 달성</label><label><input type="checkbox" id="q2">다른 부서의 도입 요청 3건 이상</label></div><div id="seal" class="no" aria-live="polite"></div></div></div></section>
+
+<style>
+#plan .wk{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:36px}#plan .wk button{border:0;border-radius:2px;background:#fff;color:#1b1608;font-weight:600;padding:0}#plan .wk button.cur{background:#1b1608;color:#fff}#plan .wk button[aria-pressed=true]{background:#b01c11;color:#fff}
+#ph{display:grid;grid-template-columns:3fr 4fr 4fr 2.4fr;gap:20px;margin-top:20px}#ph article{border-top:4px solid #b88d06;padding-top:14px}#ph article.on{border-color:#b01c11}#ph ul{margin:8px 0 12px;padding-left:1.1em}#ph p{font-weight:600}#now{margin-top:22px;font-size:19px;font-weight:600}
+@media(max-width:800px){#ph{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}@media(max-width:560px){#plan .wk{grid-template-columns:repeat(6,minmax(0,1fr))}}@media(max-width:420px){#ph{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="plan" class="band yel"><div class="in"><h2>12주차에 전담 전환, 연장, 종료 중 하나를 판단합니다</h2><p class="lead">주차를 누르면 그때 할 일을 볼 수 있습니다. 일정은 승인일부터 셉니다.</p>
+<div class="wk" id="wk" role="group" aria-label="주차 선택"></div><p id="now" aria-live="polite"></p><div id="ph"></div></div></section>
+
+<style>
+#result .k{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin:36px 0 52px}#result .k b{display:block;font-size:clamp(34px,4.4vw,52px);line-height:1.15;letter-spacing:-.04em}#result .k h3{margin:6px 0 4px;font-size:18px}
+#result .inc{border-top:1.5px solid var(--ink);padding-top:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 56px}#result ul{margin:0;padding-left:1.1em}#result li{margin-bottom:8px}
+@media(max-width:860px){#result .k{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#result .inc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="result" class="band"><div class="in"><h2>프로그램 수가 아니라 줄어든 시간과 실제 사용으로 평가합니다</h2><p class="lead">목표는 제안값이며, 3주차에 현재 값을 잰 뒤 확정합니다.</p>
+<div class="k"><div><b>30%</b><h3>건당 처리시간 단축</h3><p>같은 업무의 적용 전후를 비교합니다.</p></div><div><b>70%</b><h3>대상 직원의 주 1회 이상 사용</h3><p>사용 기록으로 확인합니다.</p></div><div><b>증가 없음</b><h3>오류·누락</h3><p>담당자가 표본을 점검합니다.</p></div><div><b>2개 모두</b><h3>매뉴얼·소스 등록</h3><p>결과보고에 첨부합니다.</p></div></div>
+<div class="inc"><div><h3>인센티브는 기존 적극행정 제도를 활용합니다</h3><p style="margin-top:8px">시는 2024년 실행계획에서 성과급 최고 등급, 인사 가점, 포상금, 희망 전보, 최대 3일의 특별휴가를 <a href="https://www.ajunews.com/view/20240613130117162">제시했습니다</a>. 현행 기준은 확인이 필요합니다.</p></div><ul><li>혁신단 성과를 적극행정 우수사례 심사 대상으로 추천합니다.</li><li>활동 시간을 근무로 인정하고, 참여 실적을 부서 성과에 반영합니다.</li><li>과제를 제안하고 시험에 참여한 부서 담당자도 보상 대상에 포함합니다.</li></ul></div></div></section>
+
+<style>
+#risk{background:#1b1608;color:#f6f0df;--ink:#f6f0df;--sub:#c5bb9f;--line:#4b432e;--red:#ff7a68}
+#flow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;align-items:stretch;margin-top:32px}#flow>div{border:1.5px solid #8b7d55;border-radius:4px;padding:20px}#flow>div:last-child{background:#f6c21c;color:#1b1608;border-color:#f6c21c}#flow strong{align-self:center;color:#ff7a68;border:2px solid;border-radius:3px;padding:8px 12px;text-align:center}
+#risk details{border-bottom:1px solid var(--line)}#risk summary{cursor:pointer;padding:15px 0;font-weight:600;font-size:18px}#risk details p{padding:0 0 18px}#rs{margin-top:28px}
+footer{padding:40px max(5vw,16px) 56px}
+@media(max-width:700px){#flow{grid-template-columns:minmax(0,1fr)}#flow strong{justify-self:center}}
+</style>
+<section id="risk" class="band"><div class="in"><h2>외부 AI 도구에는 가상자료만 넣습니다</h2><p class="lead">가장 큰 위험은 내부 자료의 유출입니다. 개발 단계와 실사용 단계의 자료를 분리해 막습니다.</p>
+<div id="flow"><div><h3>개발 단계</h3><p>클로드 코드, 코덱스, 안티그래비티 같은 외부 도구에 가상자료만 입력합니다.</p></div><strong>보안 확인<br>7주차</strong><div><h3>실사용 단계</h3><p>보안 확인을 통과한 과제만 내부 환경에서 실제 자료를 처리합니다.</p></div></div>
+<div id="rs"><details open><summary>AI가 틀린 답을 내면</summary><p>담당자가 확인한 뒤 사용하고, 처분·인허가의 최종 판단은 사람이 합니다. 2026년 10월 확정된 <a href="https://eiec.kdi.re.kr/policy/materialView.do?num=287730">공공부문 AI 윤리기준</a>으로 자율점검합니다.</p></details><details open><summary>담당자가 인사이동하면</summary><p>과제마다 정·부 담당자 2명을 두고 소스와 매뉴얼을 함께 관리합니다.</p></details><details open><summary>본업에 부담이 되면</summary><p>활동은 주 1일로 제한하고 동시에 2개 과제만 추진합니다.</p></details><details open><summary>기존 사업과 겹치면</summary><p>착수 전에 스마트도시과와 기존 정보화 사업, 시스템 연계 계획을 대조합니다.</p></details></div></div></section>
+<footer><div class="in"><p class="note">공직업무 혁신단(TF) 구성 제안(안), 2026년 12월 16일 기준. 인원, 목표, 전환 조건은 제안값이며 남양주시의 공식 발표가 아닙니다.</p></div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function tabs(btns,pick){btns.forEach((b,i)=>{b.onclick=()=>pick(i);b.onkeydown=e=>{const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(d){e.preventDefault();const n=(i+d+btns.length)%btns.length;pick(n);btns[n].focus()}}})}
+const mark=(btns,n)=>btns.forEach((b,i)=>{b.setAttribute('aria-selected',i===n);b.tabIndex=i===n?0:-1});
+
+// 인력 계산
+const unit=['명','일','주'],base=[8,1,12];
+const calc=()=>{const v=[0,1,2].map(i=>+$('#c'+i).value);v.forEach((x,i)=>$('#v'+i).textContent=x+unit[i]);$('#md').textContent=v[0]*v[1]*v[2]+'인일';$('#mdn').textContent=`${v[0]}명 × 주 ${v[1]}일 × ${v[2]}주`};
+[0,1,2].forEach(i=>$('#c'+i).oninput=calc);$('#creset').onclick=()=>{base.forEach((x,i)=>$('#c'+i).value=x);calc()};calc();
+
+// 사례
+const bar=(l,w,t,on)=>`<div class="bar ${on?'on':''}"><span>${l}</span><div><i style="width:${w}%"></i><b>${t}</b></div></div>`;
+const cases=[
+['부산 사하구','AI 행정혁신 전담팀이 국민신문고 기한 임박 알림을 직접 만들었습니다','혁신단과 가장 비슷한 사례입니다. 외주비 약 4,200만 원을 줄였고 2026년 적극행정 경진대회에서 국무총리상을 받았습니다.',bar('도입 전',66,'월 6~7건')+bar('도입 후',9,'월 1건 미만',1)+'<p class="note" style="margin-top:10px">지연·부적정 처리 민원. 도입 후 값은 직원 설명입니다.</p>','민원 기한 알림을 시범과제로 검토합니다.','https://www.fnnews.com/news/202612111510043568'],
+['김포시','당직민원 처리와 업무보고를 자동화했습니다','2025년 12월부터 2026년 6월까지 당직민원 약 4,835건을 처리했습니다. 설계와 운영 자료는 전국 시·군·구에 공유했습니다.','<p class="big">약 242시간 절감</p>','주간·월간 보고 취합을 자동화하고, 공유된 당직민원 자료를 검토합니다.','https://news.tf.co.kr/read/ogmeta/2346351.htm'],
+['서울 강남구','옥외광고 허가 여부와 근거 조문을 바로 판정합니다','별도 예산과 외부 용역 없이 만들었고 소스를 공개했습니다.',bar('도입 전',66,'10~15분')+bar('도입 후',5,'1분 이내',1)+'<p class="note" style="margin-top:10px">건당 검토시간입니다.</p>','기준이 명확한 인허가 검토에 적용하고 공개 소스를 활용합니다.','https://www.gangnam.go.kr/board/B_000031/1075162/view.do?mid=ID01_0'],
+['서울 관악구','직원 동아리가 동료의 제안을 받아 첫 과제를 골랐습니다','가장 많은 지지를 받은 엑셀 행정관리 자동화를 만들었습니다. 측정된 성과는 공개되지 않았습니다.','<p class="big">제안 약 30건</p>','전 직원 제안과 투표로 과제를 선정합니다.','https://mbiz.heraldcorp.com/article/10885053'],
+['전북도','생성형 AI 플랫폼 ‘전북AI’를 직접 구축했습니다','담당자는 순환근무 때 시스템을 이어받을 사람이 마땅치 않다고 지적했습니다.',bar('민간 제안',66,'12억~50억 원')+bar('직접 구축',4,'약 3억 원',1),'담당자 교체에 대비한 인수인계를 처음부터 설계합니다.','https://zdnet.co.kr/view/?no=20261002150718']];
+$('#ct').innerHTML=cases.map((c,i)=>`<button role="tab" id="k${i}" aria-controls="cp">${c[0]}</button>`).join('');
+const cb=$$('#ct button'),showCase=i=>{mark(cb,i);const c=cases[i];$('#cp').setAttribute('aria-labelledby','k'+i);$('#cp').innerHTML=`<h3>${c[1]}</h3><p>${c[2]}</p>${c[3]}<p class="use"><b>남양주시 적용점</b><br>${c[4]}</p><p class="note"><a href="${c[5]}">출처 보기</a></p>`};
+tabs(cb,showCase);showCase(0);
+
+// 시연 선택
+const tb=[$('#t0'),$('#t1')],showDemo=i=>{mark(tb,i);$('#d0').hidden=i!==0;$('#d1').hidden=i!==1};tabs(tb,showDemo);showDemo(0);
+$$('#tags [data-p]').forEach(a=>a.addEventListener('click',()=>showDemo(+a.dataset.p)));
+
+// 취합 시연
+const start=[['A부서','12','340'],['B부서','28','1,250'],['C부서','','480'],['D부서','9건','215'],['E부서','17','-60']];
+const fill=()=>{$('#sheet tbody').innerHTML=start.map((r,i)=>`<tr><td>${r[0]}</td><td><input id="s${i}1" aria-label="${r[0]} 건수" value="${r[1]}"></td><td><input id="s${i}2" aria-label="${r[0]} 금액" value="${r[2]}"></td></tr>`).join('');$('#out').innerHTML='<h3>취합 결과</h3><p>취합 실행을 누르면 합계와 확인할 항목이 여기에 나옵니다.</p>'};
+const run=()=>{const sum=[0,0],msg=[],name=['건수','금액'];start.forEach((r,i)=>[0,1].forEach(k=>{const raw=$(`#s${i}${k+1}`).value.trim(),m=raw.replace(/,/g,'').match(/^(-?\d+(?:\.\d+)?)\s*(건|만\s*원|만원)?$/),w=`${r[0]} ${name[k]}`;
+if(!raw)msg.push([1,`${w}: 미제출`]);else if(!m)msg.push([1,`${w}: 숫자가 아님(${raw})`]);else if(+m[1]<0)msg.push([1,`${w}: 음수 값 확인(${raw})`]);else{sum[k]+=+m[1];if(m[2])msg.push([0,`${w}: ‘${raw}’을 ${m[1]}로 정리`])}}));
+msg.sort((a,b)=>b[0]-a[0]);const n=msg.filter(m=>m[0]).length;
+$('#out').innerHTML=`<h3>취합 결과</h3><div class="sum"><p>건수 합계<b>${sum[0].toLocaleString()}건</b></p><p>금액 합계<b>${sum[1].toLocaleString()}만 원</b></p></div><p class="note">${n?`확인이 필요한 ${n}개 값은 합계에서 뺐습니다.`:'모든 값이 합계에 들어갔습니다.'}</p><ul>${msg.map(m=>`<li class="${m[0]?'bad':''}">${esc(m[1])}</li>`).join('')}</ul>`};
+$('#run').onclick=run;$('#sreset').onclick=fill;fill();run();
+
+// 기한 알림 시연
+const due=[['접수-1042',1],['접수-1047',2],['접수-1051',3],['접수-1058',5],['접수-1063',7]],done=new Set();
+$('#due').innerHTML=due.map((d,i)=>`<div><label><input type="checkbox" id="m${i}">${d[0]}</label><i></i><span></span></div>`).join('');
+const drawDue=()=>{const t=+$('#day').value;let a=0,late=0;$('#dv').textContent=t+'일 뒤';$$('#due>div').forEach((el,i)=>{const l=due[i][1]-t,ok=done.has(i),hot=!ok&&l<=1;if(!ok&&l<0)late++;else if(hot)a++;el.className=ok?'ok':hot?'hot':'';el.children[1].style.width=ok?'100%':Math.max(3,l/7*100)+'%';el.children[2].textContent=ok?'답변 완료':l<0?`${-l}일 지남`:l===0?'오늘 마감':`${l}일 남음`});
+$('#dsum').textContent=`알림 발송 ${a}건${late?`, 기한이 지난 민원 ${late}건`:''}`};
+$('#day').oninput=drawDue;$$('#due input').forEach((x,i)=>x.onchange=()=>{x.checked?done.add(i):done.delete(i);drawDue()});drawDue();
+
+// 조직
+const man='<svg viewBox="0 0 34 40" aria-hidden="true"><circle cx="17" cy="10" r="8"/><path d="M2 40V33a12 12 0 0 1 12-12h6a12 12 0 0 1 12 12v7z"/></svg>';
+$('#org').innerHTML=[['단장',1,'부시장이 과제를 승인하고 부서 간 협의를 조정합니다.'],['실무총괄',1,'연구동아리 회장이 일정과 성과를 관리하고 결과를 보고합니다.'],['진단·사례반',2,'업무의 어려움을 분석하고 타 기관 사례를 조사합니다.'],['자동화반',3,'동아리 회원을 중심으로 시제품을 만들고 시험하며 매뉴얼을 씁니다.'],['보안·확산반',1,'스마트도시과와 협조해 보안·개인정보를 검토하고 타 부서 확산을 지원합니다.']].map(r=>`<div class="ro"><h3>${r[0]} ${r[1]}명</h3><div class="ppl">${man.repeat(r[1])}</div><p>${r[2]}</p></div>`).join('');
+const seal=()=>{const n=[0,1,2].filter(i=>$('#q'+i).checked).length,s=$('#seal');s.className=n===3?'':'no';s.innerHTML=n===3?'전담 인력<br>2명 배치<br>건의':`조건 ${3-n}개가<br>남았습니다`};[0,1,2].forEach(i=>$('#q'+i).onchange=seal);seal();
+
+// 일정
+const ph=[['진단',1,3,['부서 면담과 설문','현재 소요시간 측정','시범과제 2개 선정'],'단장(부시장)이 과제를 확정합니다'],['제작',4,7,['가상자료로 시제품 제작','담당자 시험','보안·개인정보 검토'],'보안 확인을 통과해야 실제 자료를 씁니다'],['실사용',8,11,['참여 부서에 적용','오류 수정','적용 후 시간 측정'],'측정 결과를 결과보고에 씁니다'],['결과보고',12,12,['효과 비교','매뉴얼과 소스 정리','확산 계획 보고'],'시장님이 다음 단계를 판단합니다']];
+$('#wk').innerHTML=Array.from({length:12},(_,i)=>`<button id="w${i+1}" aria-label="${i+1}주차">${i+1}주</button>`).join('');
+$('#ph').innerHTML=ph.map(p=>`<article><h3>${p[0]}</h3><span class="note">${p[1]===p[2]?p[1]:p[1]+'~'+p[2]}주차</span><ul>${p[3].map(x=>`<li>${x}</li>`).join('')}</ul><p>${p[4]}</p></article>`).join('');
+const wb=$$('#wk button'),week=w=>{const k=ph.findIndex(p=>w<=p[2]),p=ph[k];wb.forEach((b,i)=>{b.className=i+1>=p[1]&&i+1<=p[2]?'cur':'';b.setAttribute('aria-pressed',i+1===w)});$$('#ph article').forEach((a,i)=>a.className=i===k?'on':'');$('#now').textContent=`${w}주차는 ${p[0]} 단계입니다. ${w===p[2]?p[4]+'.':`이 단계는 ${p[2]}주차에 끝납니다.`}`};wb.forEach((b,i)=>b.onclick=()=>week(i+1));week(1);
+
+// 3D 서류
+function scene3d(){
+const T=THREE,box=$('#stage'),rn=new T.WebGLRenderer({antialias:true,alpha:true});rn.setPixelRatio(Math.min(devicePixelRatio,2));rn.shadowMap.enabled=true;rn.shadowMap.type=T.PCFSoftShadowMap;rn.outputEncoding=T.sRGBEncoding;
+rn.domElement.setAttribute('role','img');rn.domElement.setAttribute('aria-label','흩어진 서류가 네 가지 업무 더미로 정리되는 장면');box.prepend(rn.domElement);
+const sc=new T.Scene(),cam=new T.PerspectiveCamera(30,1,.1,100);sc.add(new T.HemisphereLight(0xffffff,0xf6c21c,.72));
+const sun=new T.DirectionalLight(0xffffff,.55);sun.position.set(-5,11,5);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-8,right:8,top:7,bottom:-7,far:30});sun.shadow.radius=3;sc.add(sun);
+const fl=new T.Mesh(new T.PlaneGeometry(60,60),new T.ShadowMaterial({color:0x5c4300,opacity:.32}));fl.rotation.x=-Math.PI/2;fl.receiveShadow=true;sc.add(fl);
+const page=k=>{const c=document.createElement('canvas');c.width=360;c.height=500;const g=c.getContext('2d');g.fillStyle='#fffefa';g.fillRect(0,0,360,500);g.fillStyle='#1b1608';g.fillRect(36,40,[190,150,240,120][k],20);g.fillStyle='#a9a28f';
+if(k===0){g.strokeStyle='#8c8571';g.lineWidth=2;for(let y=0;y<9;y++)for(let x=0;x<4;x++){g.strokeRect(36+x*72,100+y*38,72,38);if(y&&x)g.fillRect(50+x*72,115+y*38,20+(x*y*7)%30,7)}g.fillStyle='#f6c21c';g.fillRect(37,101,286,36)}
+if(k===1){g.strokeStyle='#8c8571';g.lineWidth=2;g.strokeRect(36,92,288,90);g.fillRect(52,112,120,8);g.fillRect(52,140,180,8);for(let y=0;y<7;y++)g.fillRect(36,214+y*26,y%3===2?170:288,7);g.strokeStyle='#c8281c';g.lineWidth=8;g.beginPath();g.arc(268,430,36,0,7);g.stroke();g.fillStyle='#c8281c';g.fillRect(246,425,44,10)}
+if(k===2){for(let y=0;y<6;y++)g.fillRect(36,96+y*24,y===5?180:288,7);[70,110,90,140].forEach((h,i)=>{g.fillStyle=i===3?'#c8281c':'#1b1608';g.fillRect(50+i*70,440-h,44,h)})}
+if(k===3){for(let y=0;y<13;y++){g.fillStyle='#a9a28f';g.fillRect(y%4?60:36,96+y*28,y%4===3?160:y%4?264:288,7)}g.fillStyle='#f6c21caa';g.fillRect(56,206,272,32)}
+const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=8;return t};
+const geo=new T.BoxGeometry(1.5,.016,2.08),side=new T.MeshLambertMaterial({color:0xf1ead6}),tops=[0,1,2,3].map(k=>new T.MeshLambertMaterial({map:page(k)}));
+let s=11;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
+const N=18,ps=[];for(let i=0;i<4*N;i++){const k=i%4,j=(i/4)|0,m=new T.Mesh(geo,[side,side,tops[k],side,side,side]);m.castShadow=m.receiveShadow=true;sc.add(m);
+ps.push({m,k,j,a:[(rnd()-.5)*8.6,.02+i*.017,(rnd()-.5)*3.6],ry:(rnd()-.5)*5,rz:(rnd()-.5)*.1,d:rnd()*.35})}
+let t=0,goal=0,px=0,raf=0,two=false;const v=new T.Vector3(),tags=$$('#tags a');
+const spot=k=>two?[(k%2-.5)*2.8,(k>1?1.45:-1.45)]:[(k-1.5)*2.45,0];
+function pose(){for(const p of ps){let e=Math.min(1,Math.max(0,(t-p.d)/.65));e=e*e*(3-2*e);const q=spot(p.k),w=two?.42:1,lift=Math.sin(e*Math.PI)*(1+p.d*2);
+p.m.position.set(p.a[0]*w*(1-e)+q[0]*e,p.a[1]*(1-e)+(.02+p.j*.034)*e+lift,p.a[2]*(two?1.2:1)*(1-e)+q[1]*e);p.m.rotation.set(0,p.ry*(1-e)+((p.j*37%7)-3)*.008*e,p.rz*(1-e)+lift*.12)}
+cam.position.set(px*1.1,two?11:7.6,two?9.6:10.6);cam.lookAt(0,0,two?-.15:-.2);
+const W=box.clientWidth,H=box.clientHeight;tags.forEach((a,k)=>{const q=spot(k);v.set(q[0],0,q[1]+1.12).project(cam);a.style.left=(v.x+1)/2*W+'px';a.style.top=Math.min(H-40,(1-v.y)/2*H+4)+'px';const o=Math.max(0,(t-.8)/.2);a.style.opacity=o;a.style.pointerEvents=o>.5?'auto':'none';a.tabIndex=o>.5?0:-1});rn.render(sc,cam)}
+function tick(){raf=0;const d=goal-t;t=Math.abs(d)<.004?goal:t+Math.sign(d)*Math.min(Math.abs(d),auto?.011:Math.max(.02,Math.abs(d)*.2));pose();if(auto)$('#mix').value=t*100;if(t!==goal)raf=requestAnimationFrame(tick);else auto=false}
+let auto=false;const go=()=>{if(!raf)raf=requestAnimationFrame(tick)};
+const size=()=>{const W=box.clientWidth,H=box.clientHeight;two=W<560;rn.setSize(W,H,false);cam.aspect=W/H;cam.fov=two?23:Math.max(19,2*Math.atan(5.5/(W/H)/12.6)*180/Math.PI);cam.updateProjectionMatrix();pose()};
+const ro=new ResizeObserver(size);ro.observe(box);
+$('#mix').oninput=e=>{auto=false;goal=e.target.value/100;go()};
+box.addEventListener('pointermove',e=>{if(calm||e.pointerType==='touch')return;px=(e.clientX/innerWidth-.5)*2;go()});
+if(calm){t=goal=1;$('#mix').value=100;pose()}else setTimeout(()=>{if(+$('#mix').value===0){auto=true;goal=1;go()}},1400)}
+try{scene3d()}catch(e){document.body.classList.add('no3d')}
+}</script></body></html>
